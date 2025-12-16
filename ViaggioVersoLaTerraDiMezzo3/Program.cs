@@ -149,16 +149,20 @@ namespace ViaggioVersoLaTerraDiMezzo
         static void stats(int[] statistiche)
         { //mostra statistiche
 
-            Console.WriteLine(" ----------------------------");
-            Console.WriteLine("|  Vita  |  danno  |  pFuga  |");
-            Console.WriteLine(" ----------------------------");
+            Console.WriteLine(" -----------------------------");
+            Console.WriteLine("|  Vita  ||  danno  ||  pFuga |");
+            Console.WriteLine(" -----------------------------");
 
             for (int i = 0; i < statistiche.Length; i++)
             { //scorre e stampa le quantita delle statistiche
 
-                Console.Write("|   " + statistiche[i] + "   |");
+                Console.Write("|   " + statistiche[i] + "    |");
 
             }
+            Console.WriteLine("");
+            Console.WriteLine(" -----------------------------");
+            Console.WriteLine("");
+            Console.WriteLine("");
 
         }//fine mostra statistiche
 
