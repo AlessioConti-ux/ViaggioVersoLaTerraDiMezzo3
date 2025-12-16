@@ -608,9 +608,28 @@ namespace ViaggioVersoLaTerraDiMezzo
             //array quantita inventario
             int[] quantInv = { 1, 2, 1, 2 };
 
+            int[] statistiche = { 20, 5, 1 };//quantita statistiche
 
-            Console.WriteLine("Benvenuto nel viaggio Verso la Terra di Mezzo");
+            int pos = 0;//posizione iniziale
 
+
+            Console.WriteLine("Nelle antiche terre della Terra di Mezzo, quando le ombre si allungano e il destino del mondo è ancora incerto, un nuovo viaggio ha inizio.");
+            Console.WriteLine("Davanti a te si apre un cammino di 20 caselle, ognuna carica di misteri, pericoli e scelte cruciali.");
+            Console.WriteLine();
+
+            Console.WriteLine("Il tuo obiettivo, come quello degli altri viaggiatori, è raggiungere il Monte Fato, il cuore oscuro di Mordor.");
+            Console.WriteLine("Ma questo non è un semplice viaggio: lungo il percorso incontrerai creature ostili e prove che metteranno alla prova il tuo coraggio e la tua saggezza.");
+            Console.WriteLine();
+
+            Console.WriteLine("Si dice che dietro le fiamme del Monte Fato si celi un segreto antico, capace di cambiare il destino della Terra di Mezzo.");
+            Console.WriteLine("Solo chi riuscirà ad arrivare fino alla fine del cammino potrà scoprire cosa si nasconde davvero oltre il fuoco e l’ombra.");
+            Console.WriteLine();
+
+            Console.WriteLine("Prepara il tuo spirito, affila i tuoi sensi e muovi il primo passo:");
+            Console.WriteLine("il destino del viaggio è nelle tue mani.");
+
+            Console.WriteLine(" ");
+            Console.WriteLine(" ");
             Console.WriteLine(" ");
 
             Console.WriteLine("Adesso la scelta sta a te, chi vuoi diventare in questo duro e avventuroso mondo?");
@@ -638,9 +657,7 @@ namespace ViaggioVersoLaTerraDiMezzo
 
             string personaggio = Console.ReadLine();
 
-            int[] statistiche = { 20, 5, 1 };//quantita statistiche
 
-            int pos = 0;//posizione iniziale
 
             Console.WriteLine("");
             Console.WriteLine("---Statistiche iniziali---");
@@ -706,15 +723,15 @@ namespace ViaggioVersoLaTerraDiMezzo
             {//continua fino alla morte o all arrivo al monte fato
 
                 Console.WriteLine(" ");
-                Console.WriteLine(" ");
-                Console.WriteLine("Adesso cosa vuoi fare?");
-                Console.WriteLine("1) tira il dado e avventurati il questo mondo");
-                Console.WriteLine("2) mostra il tuo status attuale");
-                Console.WriteLine("3) mostra inventario");
-                Console.WriteLine("4) usa un oggetto nel tuo inventario");
-                Console.WriteLine("5)Vedere la tua posizione");
-                Console.WriteLine("6) esci");
-                Console.WriteLine("");
+                Console.WriteLine(" ---------------------------------------------");
+                Console.WriteLine("|Adesso cosa vuoi fare?                       |");
+                Console.WriteLine("|1) tira il dado e avventurati il questo mondo|");
+                Console.WriteLine("|2) mostra il tuo status attuale              |");
+                Console.WriteLine("|3) mostra inventario                         |");
+                Console.WriteLine("|4) usa un oggetto nel tuo inventario         |");
+                Console.WriteLine("|5)Vedere la tua posizione                    |");
+                Console.WriteLine("|6) esci                                      |");
+                Console.WriteLine(" ---------------------------------------------");
 
 
                 int scelta = Convert.ToInt32(Console.ReadLine());
