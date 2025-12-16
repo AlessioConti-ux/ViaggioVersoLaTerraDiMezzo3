@@ -602,15 +602,12 @@ namespace ViaggioVersoLaTerraDiMezzo
         /// 
         ///MAIN
         ///
-        static void Main(string[] args)
-        { //inizio main
+        static void Main(string[] args) { //inizio main
 
 
-            //array inventario
-            string[] inv = { "pCura", "Torta", "Armat", "pForz" };
+            string[] inv = { "pCura", "Torta", "Armat", "pForz" };//array inventario
 
-            //array quantita inventario
-            int[] quantInv = { 1, 2, 1, 2 };
+            int[] quantInv = { 1, 2, 1, 2 };//array quantita inventario
 
             int[] statistiche = { 20, 5, 1 };//quantita statistiche
 
@@ -666,43 +663,37 @@ namespace ViaggioVersoLaTerraDiMezzo
             Console.WriteLine("");
             Console.WriteLine("---Statistiche iniziali---");
 
-            //questo perche frodo ha 5 di vita in piu 
-            if (personaggio == "Frodo")
-            {
+            
+            if (personaggio == "Frodo") {  //questo perche frodo ha 5 di vita in piu 
 
                 statistiche[0] = statistiche[0] + 5;
                 Console.WriteLine("Vita = " + statistiche[0]);
             }
-            else
-            {
+            else  {
 
                 Console.WriteLine("Vita = " + statistiche[0]);
 
             }
 
-            if (personaggio == "Sam")
-            { //Sam ha piu danno
+            if (personaggio == "Sam") { //Sam ha piu danno
 
                 statistiche[1] = statistiche[1] + 1;
                 Console.WriteLine("Danno = " + statistiche[1]);
 
             }
-            else
-            {
+            else {
 
                 Console.WriteLine("Danno = " + statistiche[1]);
 
             }
 
-            if (personaggio == "Merry")
-            {//Mery a piu probab di fuga
+            if (personaggio == "Merry")  {//Mery a piu probab di fuga
 
                 statistiche[2] = statistiche[2] + 1;
                 Console.WriteLine("Probabilita di fuga = " + statistiche[2] + " su 5");
 
             }
-            else
-            {
+            else {
 
                 Console.WriteLine("Probabilita di fuga = " + statistiche[2]);
 
