@@ -539,7 +539,6 @@ namespace ViaggioVersoLaTerraDiMezzo
                     Console.WriteLine("       |        |");
                     Console.WriteLine("       |        |");
                     Console.WriteLine("       |        |");
-
                     Console.WriteLine("       |        |");
                     Console.WriteLine("       |        |");
                     Console.WriteLine("       |        |");
